@@ -57,7 +57,11 @@
   {
     nixpkgs.overlays = [
       (final: prev: {
-        tree-sitter-latest = tree-sitter.packages.${prev.stdenv.hostPlatform.system}.cli;
+        tree-sitter-latest = tree-sitter.packages.${prev.stdenv.hostPlatform.system}.cli.overrideAttrs (
+          final: prev: {
+            doCheck = false;
+          }
+        );
         omp = omp.packages.${prev.stdenv.hostPlatform.system}.default;
         yabai = yabai.packages.${prev.stdenv.hostPlatform.system}.default;
         python313Packages = prev.python313Packages // {

@@ -40,7 +40,7 @@
 
   # Used for backwards compatibility, please read the changelog before changing.
   # $ darwin-rebuild changelog
-  system.stateVersion = 5;
+  system.stateVersion = 6;
 
   system.primaryUser = "zhufu";
 
@@ -85,10 +85,8 @@
       right_padding = 10;
       window_gap = 0;
       layout = "bsp";
-      window_animation_duration = 1;
       window_shadow = "float";
       window_opacity = "on";
-      active_window_opacity = "1";
       normal_window_opacity = "0.95";
       insert_feedback_color = "#F7821B";
     };
