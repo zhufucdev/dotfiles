@@ -661,11 +661,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793115124,
-        "narHash": "sha256-Ui2JF6w1a5jcWA37e7BCFnaC7VlVs2Sx69edDL4cpDQ=",
+        "lastModified": 1797058897,
+        "narHash": "sha256-6GRaIlWN+joMBQ3CK/pks28OAiOkq+seo97VDiUbKWE=",
         "owner": "zhufucdev",
         "repo": "yabai",
-        "rev": "b69b209550fe3e77d1e021555743dfe0a8c5c011",
+        "rev": "42d5439ecf4c5e5e8171472f948781abf84448f5",
         "type": "github"
       },
       "original": {
