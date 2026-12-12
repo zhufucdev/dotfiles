@@ -56,8 +56,8 @@
     enable = true;
     package = pkgs.ledoxide-openai;
     authKeyFile = config.sops.secrets.ledoxide.path;
-    captionModel = "Qwen3.8-27B-oQ4e-mtp";
-    extractModel = "Qwen3.8-27B-oQ4e-mtp";
+    captionModel = "Qwen4-35B-A3B-oQ4e-mtp";
+    extractModel = "Qwen4-35B-A3B-oQ4e-mtp";
     extraOpts = [
       ''-c "Transport: railway, subway, rental vehicles"''
       ''-c "Rent: charged as a household from landlord"''
