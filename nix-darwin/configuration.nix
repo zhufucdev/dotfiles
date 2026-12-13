@@ -89,6 +89,7 @@
       window_opacity = "on";
       normal_window_opacity = "0.95";
       insert_feedback_color = "#F7821B";
+      window_native_tabs = "on";
     };
     extraConfig = ''
       yabai -m rule --add app='System Settings' manage=off
